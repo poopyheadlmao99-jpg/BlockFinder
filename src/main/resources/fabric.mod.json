@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "blockfinder",
+	"version": "${version}",
+	"name": "BlockFinder",
+	"description": "Finds and highlights chosen blocks in loaded chunks.",
+	"license": "CC0-1.0",
+	"icon": "assets/blockfinder/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.blockfinder.BlockFinderClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"minecraft": "1.21.11",
+		"java": ">=21",
+		"fabric-api": ">=0.141.0"
+	}
+}
